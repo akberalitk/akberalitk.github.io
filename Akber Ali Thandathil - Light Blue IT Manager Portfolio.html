@@ -1,0 +1,799 @@
+<!DOCTYPE html>
+<html lang="en" class="scroll-smooth">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Akber Ali Thandathil | Manager - Information Technology</title>
+    <meta name="description" content="Executive Portfolio & CV of Akber Ali Thandathil, Manager - Information Technology in Abu Dhabi, UAE. 12+ years in IT Operations, End User Computing, Cloud, and Hospitality/Retail POS.">
+    <!-- Tailwind CSS -->
+    <script src="https://cdn.tailwindcss.com"></script>
+    <!-- Inter Font -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700;800&display=swap" rel="stylesheet">
+    <!-- Font Awesome Icons -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css">
+    <script>
+        tailwind.config = {
+            theme: {
+                extend: {
+                    fontFamily: {
+                        sans: ['Inter', 'system-ui', '-apple-system', 'sans-serif'],
+                    },
+                    colors: {
+                        ice: {
+                            50: '#f0f7ff',
+                            100: '#e0f2fe',
+                            200: '#bae6fd',
+                            300: '#7dd3fc',
+                        },
+                        brand: {
+                            500: '#0ea5e9',
+                            600: '#0284c7',
+                            700: '#0369a1',
+                            800: '#075985',
+                            900: '#0c4a6e',
+                        },
+                        ink: '#0f172a',
+                    }
+                }
+            }
+        }
+    </script>
+    <style>
+        /* Subtle blue dot grid pattern for the light hero banner */
+        .hero-pattern {
+            background-color: #f0f7ff;
+            background-image: radial-gradient(#bae6fd 1.25px, transparent 1.25px);
+            background-size: 26px 26px;
+        }
+
+        /* Print-friendly rules for clean PDF export */
+        @media print {
+            body {
+                background-color: #ffffff !important;
+                color: #0f172a !important;
+                font-size: 10.5pt !important;
+            }
+            .no-print {
+                display: none !important;
+            }
+            .hero-pattern {
+                background: #f0f7ff !important;
+                -webkit-print-color-adjust: exact;
+                print-color-adjust: exact;
+                padding: 1.5rem 0 !important;
+            }
+            .print-container {
+                max-width: 100% !important;
+                padding: 0 !important;
+                margin: 0 !important;
+            }
+            section {
+                page-break-inside: avoid;
+                margin-bottom: 1.25rem !important;
+            }
+            .card-print {
+                box-shadow: none !important;
+                border: 1px solid #cbd5e1 !important;
+                background: #ffffff !important;
+            }
+            .experience-item {
+                display: flex !important;
+            }
+            .skill-card {
+                display: block !important;
+            }
+        }
+    </style>
+</head>
+<body class="bg-ice-50 text-ink font-sans antialiased selection:bg-brand-600 selection:text-white">
+
+    <!-- Clean White Sticky Navigation Bar -->
+    <nav class="no-print sticky top-0 z-50 bg-white/95 backdrop-blur-md border-b border-ice-200/80 shadow-sm">
+        <div class="max-w-6xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="flex items-center justify-between h-16">
+                <!-- Brand Profile Image & Name -->
+                <a href="#" class="flex items-center gap-3 group">
+                    <div class="w-9 h-9 rounded-full p-0.5 bg-gradient-to-br from-brand-500 to-brand-700 shadow-sm group-hover:scale-105 transition-transform overflow-hidden shrink-0">
+                        <img
+                            id="nav-profile-img"
+                            src="179706.jpg"
+                            alt="Akber Ali Thandathil"
+                            onerror="this.onerror=null; this.src='data:image/svg+xml,%3Csvg xmlns=%22http://www.w3.org/2000/svg%22 viewBox=%220 0 128 128%22%3E%3Crect width=%22128%22 height=%22128%22 fill=%22%23e0f2fe%22/%3E%3Ccircle cx=%2264%22 cy=%2246%22 r=%2222%22 fill=%22%230284c7%22/%3E%3Cpath d=%22M24 114c0-22.091 17.909-40 40-40s40 17.909 40 40%22 fill=%22%230284c7%22/%3E%3C/svg%3E';"
+                            class="w-full h-full rounded-full object-cover object-top bg-ice-100 border border-white"
+                        >
+                    </div>
+                    <span class="font-bold text-sm sm:text-base tracking-tight text-ink">Akber Ali Thandathil</span>
+                </a>
+
+                <!-- Desktop Navigation Links -->
+                <div class="hidden md:flex items-center space-x-6 text-sm font-medium text-slate-600">
+                    <a href="#summary" class="hover:text-brand-600 transition-colors">Summary</a>
+                    <a href="#expertise" class="hover:text-brand-600 transition-colors">Expertise</a>
+                    <a href="#skills" class="hover:text-brand-600 transition-colors">Skills</a>
+                    <a href="#experience" class="hover:text-brand-600 transition-colors">Experience</a>
+                    <a href="#education" class="hover:text-brand-600 transition-colors">Education</a>
+                </div>
+
+                <!-- Right Action Buttons -->
+                <div class="flex items-center gap-2.5">
+                    <button onclick="window.print()" type="button" class="hidden sm:inline-flex items-center gap-2 px-3.5 py-2 rounded-xl bg-ice-100 hover:bg-ice-200 text-brand-700 text-xs font-semibold border border-ice-200 transition-colors cursor-pointer">
+                        <i class="fa-solid fa-file-pdf"></i>
+                        <span>Print / Save PDF CV</span>
+                    </button>
+                    <a href="#contact" class="inline-flex items-center gap-2 px-4 py-2 rounded-xl bg-brand-600 hover:bg-brand-700 text-white text-xs sm:text-sm font-semibold shadow-sm transition-colors">
+                        <span>Contact</span>
+                    </a>
+                    <!-- Mobile Menu Toggle -->
+                    <button id="mobile-menu-btn" type="button" aria-label="Toggle menu" class="md:hidden p-2 rounded-lg text-slate-600 hover:bg-ice-100 hover:text-brand-700">
+                        <i class="fa-solid fa-bars text-lg"></i>
+                    </button>
+                </div>
+            </div>
+        </div>
+
+        <!-- Mobile Menu Dropdown -->
+        <div id="mobile-menu" class="hidden md:hidden bg-white border-b border-ice-200 px-4 pt-2 pb-4 space-y-1.5 shadow-sm">
+            <a href="#summary" class="mobile-nav-link block px-3 py-2 rounded-lg text-sm font-medium text-slate-700 hover:bg-ice-50 hover:text-brand-700">Summary</a>
+            <a href="#expertise" class="mobile-nav-link block px-3 py-2 rounded-lg text-sm font-medium text-slate-700 hover:bg-ice-50 hover:text-brand-700">Core Expertise</a>
+            <a href="#skills" class="mobile-nav-link block px-3 py-2 rounded-lg text-sm font-medium text-slate-700 hover:bg-ice-50 hover:text-brand-700">Technical Skills</a>
+            <a href="#experience" class="mobile-nav-link block px-3 py-2 rounded-lg text-sm font-medium text-slate-700 hover:bg-ice-50 hover:text-brand-700">Experience</a>
+            <a href="#education" class="mobile-nav-link block px-3 py-2 rounded-lg text-sm font-medium text-slate-700 hover:bg-ice-50 hover:text-brand-700">Education</a>
+            <a href="#contact" class="mobile-nav-link block px-3 py-2 rounded-lg text-sm font-semibold text-brand-700 hover:bg-ice-50">Contact</a>
+            <button onclick="window.print()" type="button" class="w-full text-left px-3 py-2 rounded-lg text-sm font-semibold text-brand-700 hover:bg-ice-50 flex items-center gap-2">
+                <i class="fa-solid fa-file-pdf"></i> Print / Save as PDF
+            </button>
+        </div>
+    </nav>
+                <!-- Circular Professional Portrait Slot (Clickable to Upload Photo) -->
+                <div class="shrink-0 flex flex-col items-center gap-2.5">
+                    <div class="relative group cursor-pointer" onclick="document.getElementById('photo-upload-input').click();" title="Click to upload your photo">
+                        <div class="w-36 h-36 sm:w-44 sm:h-44 rounded-full p-1.5 bg-gradient-to-tr from-brand-600 via-brand-500 to-ice-300 shadow-lg">
+                            <img
+                                id="hero-profile-img"
+                                src="179706.jpg"
+                                alt="Akber Ali Thandathil"
+                                onerror="this.onerror=null; this.src='data:image/svg+xml,%3Csvg xmlns=%22http://www.w3.org/2000/svg%22 viewBox=%220 0 256 256%22%3E%3Crect width=%22256%22 height=%22256%22 fill=%22%23e0f2fe%22/%3E%3Ccircle cx=%22128%22 cy=%2292%22 r=%2244%22 fill=%22%230284c7%22/%3E%3Cpath d=%22M48 228c0-44.183 35.817-80 80-80s80 35.817 80 80%22 fill=%22%230284c7%22/%3E%3C/svg%3E';"
+                                class="w-full h-full rounded-full object-cover object-top bg-ice-100 border-4 border-white"
+                            >
+                        </div>
+                        <!-- Camera Upload Badge -->
+                        <span class="no-print absolute bottom-2 right-2 w-9 h-9 rounded-full bg-brand-600 group-hover:bg-brand-700 text-white border-2 border-white flex items-center justify-center shadow-md transition-transform group-hover:scale-110" title="Upload / Change Photo">
+                            <i class="fa-solid fa-camera text-sm"></i>
+                        </span>
+                    </div>
+                    <!-- Subtle Upload Photo Trigger -->
+                    <button type="button" onclick="document.getElementById('photo-upload-input').click();" class="no-print inline-flex items-center gap-1.5 px-3 py-1 rounded-full bg-ice-100 hover:bg-ice-200 text-brand-700 text-xs font-semibold border border-ice-200 transition-colors cursor-pointer">
+                        <i class="fa-solid fa-upload text-[11px]"></i>
+                        <span>Change / Upload Photo</span>
+                    </button>
+                    <input type="file" id="photo-upload-input" accept="image/*" class="hidden">
+                </div>
+                    <!-- Verified / Active Badge -->
+                    <span class="no-print absolute bottom-2 right-2 w-7 h-7 rounded-full bg-brand-600 text-white border-2 border-white flex items-center justify-center shadow" title="IT Leadership Profile">
+                        <i class="fa-solid fa-check text-xs"></i>
+                    </span>
+                </div>
+
+                <!-- Hero Text & Identity -->
+                <div class="flex-1 text-center lg:text-left">
+                    <div class="inline-flex items-center gap-2 px-3.5 py-1 rounded-full bg-ice-100 text-brand-700 border border-ice-200 text-xs font-semibold tracking-wide uppercase mb-4">
+                        <i class="fa-solid fa-shield-halved"></i>
+                        <span>12+ Years IT Leadership • Abu Dhabi, UAE</span>
+                    </div>
+
+                    <h1 class="text-3xl sm:text-4xl lg:text-5xl font-extrabold tracking-tight text-ink">
+                        Akber Ali Thandathil
+                    </h1>
+                    <p class="text-lg sm:text-xl font-bold text-brand-600 mt-2">
+                        Manager - Information Technology
+                    </p>
+                    <p class="text-xs sm:text-sm font-semibold tracking-wide uppercase text-slate-600 mt-2">
+                        IT Operations <span class="text-brand-500 mx-1.5">•</span> Service Delivery <span class="text-brand-500 mx-1.5">•</span> Automation <span class="text-brand-500 mx-1.5">•</span> Project Management
+                    </p>
+
+                    <!-- Direct Contact Strip -->
+                    <div class="flex flex-wrap items-center justify-center lg:justify-start gap-y-2.5 gap-x-5 mt-6 text-sm text-slate-600">
+                        <span class="inline-flex items-center gap-2">
+                            <i class="fa-solid fa-location-dot text-brand-600"></i>
+                            <span>Abu Dhabi, United Arab Emirates</span>
+                        </span>
+                        <a href="tel:+971568065916" class="inline-flex items-center gap-2 hover:text-brand-700 font-medium transition-colors">
+                            <i class="fa-solid fa-phone text-brand-600"></i>
+                            <span>+971 56 806 5916</span>
+                        </a>
+                        <a href="mailto:akberalitk7@gmail.com" class="inline-flex items-center gap-2 hover:text-brand-700 font-medium transition-colors">
+                            <i class="fa-solid fa-envelope text-brand-600"></i>
+                            <span>akberalitk7@gmail.com</span>
+                        </a>
+                    </div>
+
+                    <!-- Primary Action Buttons -->
+                    <div class="no-print flex flex-wrap items-center justify-center lg:justify-start gap-3 mt-7">
+                        <a href="#contact" class="inline-flex items-center gap-2 px-5 py-2.5 rounded-xl bg-brand-600 hover:bg-brand-700 text-white font-semibold text-sm shadow-md shadow-brand-600/20 transition-all">
+                            <i class="fa-solid fa-paper-plane"></i>
+                            <span>Contact Me</span>
+                        </a>
+                        <a href="https://www.linkedin.com/in/akber-ali-thandathil-9358877b" target="_blank" rel="noopener noreferrer" class="inline-flex items-center gap-2 px-5 py-2.5 rounded-xl bg-ice-100 hover:bg-ice-200 text-brand-800 font-semibold text-sm border border-ice-200 transition-all">
+                            <i class="fa-brands fa-linkedin text-brand-600 text-base"></i>
+                            <span>LinkedIn Profile</span>
+                        </a>
+                        <button onclick="window.print()" type="button" class="inline-flex items-center gap-2 px-5 py-2.5 rounded-xl bg-white hover:bg-slate-50 text-slate-700 font-semibold text-sm border border-slate-300 transition-all cursor-pointer">
+                            <i class="fa-solid fa-print text-brand-600"></i>
+                            <span>Print / Save PDF CV</span>
+                        </button>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </header>
+
+    <!-- Main Content -->
+    <main class="max-w-6xl mx-auto px-4 sm:px-6 lg:px-8 py-12 space-y-12 print-container">
+
+        <!-- 1. Professional Summary -->
+        <section id="summary" class="scroll-mt-24">
+            <div class="bg-white rounded-2xl p-6 sm:p-8 shadow-sm border border-ice-200 card-print">
+                <div class="flex items-center gap-3 mb-4">
+                    <div class="w-10 h-10 rounded-xl bg-ice-100 text-brand-600 flex items-center justify-center">
+                        <i class="fa-solid fa-user-tie text-lg"></i>
+                    </div>
+                    <div>
+                        <h2 class="text-xl sm:text-2xl font-bold text-ink">Professional Summary</h2>
+                        <p class="text-xs text-slate-500">Executive Overview &amp; IT Leadership Focus</p>
+                    </div>
+                </div>
+                <div class="space-y-4 text-slate-700 text-sm sm:text-base leading-relaxed">
+                    <p>
+                        Results-driven IT Manager with <strong class="text-ink font-semibold">12+ years of experience</strong> specialising in <strong class="text-ink font-semibold">IT Operations and End User Computing</strong>, delivering stable, secure and well-supported technology for multi-site hospitality, catering and retail businesses in the UAE.
+                    </p>
+                    <p>
+                        Skilled in managing the complete end-user environment, from devices, endpoints and identity to <strong class="text-ink font-semibold">Microsoft 365, Azure Virtual Desktop and POS systems</strong>, supported by an SLA-driven service desk. Proven ability to lead IT teams and service providers, strengthen security and business continuity, control budgets and vendor contracts, and deliver IT mobilisation and transformation projects on time and within budget.
+                    </p>
+                </div>
+
+                <!-- Key Highlights Strip -->
+                <div class="grid grid-cols-2 sm:grid-cols-4 gap-4 mt-6 pt-6 border-t border-ice-100">
+                    <div class="p-4 rounded-xl bg-ice-50 border border-ice-200/70">
+                        <div class="text-2xl font-extrabold text-brand-700">12+ Yrs</div>
+                        <div class="text-xs font-medium text-slate-600 mt-0.5">Enterprise IT Experience</div>
+                    </div>
+                    <div class="p-4 rounded-xl bg-ice-50 border border-ice-200/70">
+                        <div class="text-2xl font-extrabold text-brand-600">24/7</div>
+                        <div class="text-xs font-medium text-slate-600 mt-0.5">Critical-System Support</div>
+                    </div>
+                    <div class="p-4 rounded-xl bg-ice-50 border border-ice-200/70">
+                        <div class="text-2xl font-extrabold text-brand-700">ITIL</div>
+                        <div class="text-xs font-medium text-slate-600 mt-0.5">SLA-Driven Service Desk</div>
+                    </div>
+                    <div class="p-4 rounded-xl bg-ice-50 border border-ice-200/70">
+                        <div class="text-2xl font-extrabold text-brand-600">Multi-Site</div>
+                        <div class="text-xs font-medium text-slate-600 mt-0.5">Hospitality, Retail &amp; Events</div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- 2. Core Expertise Pillars -->
+        <section id="expertise" class="scroll-mt-24">
+            <div class="mb-6">
+                <h2 class="text-xl sm:text-2xl font-bold text-ink">Core Expertise</h2>
+                <p class="text-sm text-slate-600 mt-1">Six strategic pillars delivering stable, secure, and cost-effective IT operations</p>
+            </div>
+
+            <div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-5">
+                <!-- Pillar 1 -->
+                <div class="bg-white rounded-2xl p-6 shadow-sm border border-ice-200 hover:border-brand-500 hover:shadow-md transition-all card-print">
+                    <div class="w-11 h-11 rounded-xl bg-ice-100 text-brand-600 flex items-center justify-center mb-4">
+                        <i class="fa-solid fa-headset text-lg"></i>
+                    </div>
+                    <h3 class="text-base font-bold text-ink mb-3">IT Operations &amp; Service Desk</h3>
+                    <ul class="space-y-2 text-sm text-slate-600">
+                        <li class="flex items-start gap-2.5">
+                            <i class="fa-solid fa-circle-check text-brand-600 text-xs mt-1"></i>
+                            <span>Multi-site IT operations</span>
+                        </li>
+                        <li class="flex items-start gap-2.5">
+                            <i class="fa-solid fa-circle-check text-brand-600 text-xs mt-1"></i>
+                            <span>L1/L2 support, escalation &amp; SLAs</span>
+                        </li>
+                        <li class="flex items-start gap-2.5">
+                            <i class="fa-solid fa-circle-check text-brand-600 text-xs mt-1"></i>
+                            <span>24/7 critical-system support</span>
+                        </li>
+                    </ul>
+                </div>
+
+                <!-- Pillar 2 -->
+                <div class="bg-white rounded-2xl p-6 shadow-sm border border-ice-200 hover:border-brand-500 hover:shadow-md transition-all card-print">
+                    <div class="w-11 h-11 rounded-xl bg-ice-100 text-brand-600 flex items-center justify-center mb-4">
+                        <i class="fa-solid fa-cloud text-lg"></i>
+                    </div>
+                    <h3 class="text-base font-bold text-ink mb-3">Cloud &amp; Endpoints</h3>
+                    <ul class="space-y-2 text-sm text-slate-600">
+                        <li class="flex items-start gap-2.5">
+                            <i class="fa-solid fa-circle-check text-brand-600 text-xs mt-1"></i>
+                            <span>Azure &amp; Azure Virtual Desktop</span>
+                        </li>
+                        <li class="flex items-start gap-2.5">
+                            <i class="fa-solid fa-circle-check text-brand-600 text-xs mt-1"></i>
+                            <span>Intune &amp; Endpoint Central</span>
+                        </li>
+                        <li class="flex items-start gap-2.5">
+                            <i class="fa-solid fa-circle-check text-brand-600 text-xs mt-1"></i>
+                            <span>Microsoft 365, Exchange &amp; AD</span>
+                        </li>
+                    </ul>
+                </div>
+
+                <!-- Pillar 3 -->
+                <div class="bg-white rounded-2xl p-6 shadow-sm border border-ice-200 hover:border-brand-500 hover:shadow-md transition-all card-print">
+                    <div class="w-11 h-11 rounded-xl bg-ice-100 text-brand-600 flex items-center justify-center mb-4">
+                        <i class="fa-solid fa-file-invoice-dollar text-lg"></i>
+                    </div>
+                    <h3 class="text-base font-bold text-ink mb-3">Budget &amp; Procurement</h3>
+                    <ul class="space-y-2 text-sm text-slate-600">
+                        <li class="flex items-start gap-2.5">
+                            <i class="fa-solid fa-circle-check text-brand-600 text-xs mt-1"></i>
+                            <span>IT budget &amp; cost savings</span>
+                        </li>
+                        <li class="flex items-start gap-2.5">
+                            <i class="fa-solid fa-circle-check text-brand-600 text-xs mt-1"></i>
+                            <span>Procurement &amp; TCO analysis</span>
+                        </li>
+                        <li class="flex items-start gap-2.5">
+                            <i class="fa-solid fa-circle-check text-brand-600 text-xs mt-1"></i>
+                            <span>Vendor contracts &amp; SLAs</span>
+                        </li>
+                    </ul>
+                </div>
+
+                <!-- Pillar 4 -->
+                <div class="bg-white rounded-2xl p-6 shadow-sm border border-ice-200 hover:border-brand-500 hover:shadow-md transition-all card-print">
+                    <div class="w-11 h-11 rounded-xl bg-ice-100 text-brand-600 flex items-center justify-center mb-4">
+                        <i class="fa-solid fa-cash-register text-lg"></i>
+                    </div>
+                    <h3 class="text-base font-bold text-ink mb-3">Hospitality &amp; Retail POS</h3>
+                    <ul class="space-y-2 text-sm text-slate-600">
+                        <li class="flex items-start gap-2.5">
+                            <i class="fa-solid fa-circle-check text-brand-600 text-xs mt-1"></i>
+                            <span>Oracle Simphony / Micros</span>
+                        </li>
+                        <li class="flex items-start gap-2.5">
+                            <i class="fa-solid fa-circle-check text-brand-600 text-xs mt-1"></i>
+                            <span>Retail POS rollout &amp; support</span>
+                        </li>
+                        <li class="flex items-start gap-2.5">
+                            <i class="fa-solid fa-circle-check text-brand-600 text-xs mt-1"></i>
+                            <span>Site &amp; event IT mobilisation</span>
+                        </li>
+                    </ul>
+                </div>
+
+                <!-- Pillar 5 -->
+                <div class="bg-white rounded-2xl p-6 shadow-sm border border-ice-200 hover:border-brand-500 hover:shadow-md transition-all card-print">
+                    <div class="w-11 h-11 rounded-xl bg-ice-100 text-brand-600 flex items-center justify-center mb-4">
+                        <i class="fa-solid fa-shield-virus text-lg"></i>
+                    </div>
+                    <h3 class="text-base font-bold text-ink mb-3">Security &amp; Continuity</h3>
+                    <ul class="space-y-2 text-sm text-slate-600">
+                        <li class="flex items-start gap-2.5">
+                            <i class="fa-solid fa-circle-check text-brand-600 text-xs mt-1"></i>
+                            <span>AD &amp; ADManager Plus access</span>
+                        </li>
+                        <li class="flex items-start gap-2.5">
+                            <i class="fa-solid fa-circle-check text-brand-600 text-xs mt-1"></i>
+                            <span>Endpoint protection &amp; policies</span>
+                        </li>
+                        <li class="flex items-start gap-2.5">
+                            <i class="fa-solid fa-circle-check text-brand-600 text-xs mt-1"></i>
+                            <span>Backup, DR &amp; continuity</span>
+                        </li>
+                    </ul>
+                </div>
+
+                <!-- Pillar 6 -->
+                <div class="bg-white rounded-2xl p-6 shadow-sm border border-ice-200 hover:border-brand-500 hover:shadow-md transition-all card-print">
+                    <div class="w-11 h-11 rounded-xl bg-ice-100 text-brand-600 flex items-center justify-center mb-4">
+                        <i class="fa-solid fa-chart-line text-lg"></i>
+                    </div>
+                    <h3 class="text-base font-bold text-ink mb-3">Leadership &amp; Reporting</h3>
+                    <ul class="space-y-2 text-sm text-slate-600">
+                        <li class="flex items-start gap-2.5">
+                            <i class="fa-solid fa-circle-check text-brand-600 text-xs mt-1"></i>
+                            <span>Lead &amp; develop the IT team</span>
+                        </li>
+                        <li class="flex items-start gap-2.5">
+                            <i class="fa-solid fa-circle-check text-brand-600 text-xs mt-1"></i>
+                            <span>KPIs &amp; performance tracking</span>
+                        </li>
+                        <li class="flex items-start gap-2.5">
+                            <i class="fa-solid fa-circle-check text-brand-600 text-xs mt-1"></i>
+                            <span>Senior management reporting</span>
+                        </li>
+                    </ul>
+                </div>
+            </div>
+        </section>
+
+        <!-- 3. Technical Skills (Interactive Filter) -->
+        <section id="skills" class="scroll-mt-24">
+            <div class="flex flex-col sm:flex-row sm:items-end justify-between gap-4 mb-6">
+                <div>
+                    <h2 class="text-xl sm:text-2xl font-bold text-ink">Technical Skills</h2>
+                    <p class="text-sm text-slate-600 mt-1">Enterprise platforms, ITSM governance, and application technologies</p>
+                </div>
+
+                <!-- Category Filter Pills -->
+                <div class="no-print flex flex-wrap gap-1.5 bg-ice-100 p-1 rounded-xl border border-ice-200">
+                    <button type="button" data-skill-filter="all" class="skill-tab-btn px-3 py-1.5 rounded-lg text-xs font-semibold bg-brand-600 text-white shadow-sm transition-all cursor-pointer">All</button>
+                    <button type="button" data-skill-filter="cloud" class="skill-tab-btn px-3 py-1.5 rounded-lg text-xs font-semibold text-brand-800 hover:bg-white/70 transition-all cursor-pointer">Cloud &amp; Identity</button>
+                    <button type="button" data-skill-filter="itsm" class="skill-tab-btn px-3 py-1.5 rounded-lg text-xs font-semibold text-brand-800 hover:bg-white/70 transition-all cursor-pointer">ITSM &amp; Infra</button>
+                    <button type="button" data-skill-filter="pos" class="skill-tab-btn px-3 py-1.5 rounded-lg text-xs font-semibold text-brand-800 hover:bg-white/70 transition-all cursor-pointer">POS &amp; Apps</button>
+                </div>
+            </div>
+
+            <div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-4">
+                <!-- Service Desk & ITSM -->
+                <div data-skill-cat="itsm" class="skill-card bg-white rounded-2xl p-5 border border-ice-200 shadow-sm card-print">
+                    <div class="flex items-center gap-2.5 text-brand-700 font-bold text-sm mb-2">
+                        <span class="w-2.5 h-2.5 rounded-full bg-brand-500"></span>
+                        <span>Service Desk &amp; ITSM</span>
+                    </div>
+                    <p class="text-sm text-slate-600 leading-relaxed">
+                        ITIL-aligned processes, ticketing, SLA &amp; KPI reporting, incident, problem &amp; change management, asset management
+                    </p>
+                </div>
+
+                <!-- Endpoint & Identity -->
+                <div data-skill-cat="cloud" class="skill-card bg-white rounded-2xl p-5 border border-ice-200 shadow-sm card-print">
+                    <div class="flex items-center gap-2.5 text-brand-700 font-bold text-sm mb-2">
+                        <span class="w-2.5 h-2.5 rounded-full bg-brand-500"></span>
+                        <span>Endpoint &amp; Identity</span>
+                    </div>
+                    <p class="text-sm text-slate-600 leading-relaxed">
+                        ManageEngine Endpoint Central, ADManager Plus, Microsoft Intune, Active Directory
+                    </p>
+                </div>
+
+                <!-- Cloud & Workplace -->
+                <div data-skill-cat="cloud" class="skill-card bg-white rounded-2xl p-5 border border-ice-200 shadow-sm card-print">
+                    <div class="flex items-center gap-2.5 text-brand-700 font-bold text-sm mb-2">
+                        <span class="w-2.5 h-2.5 rounded-full bg-brand-500"></span>
+                        <span>Cloud &amp; Workplace</span>
+                    </div>
+                    <p class="text-sm text-slate-600 leading-relaxed">
+                        Microsoft Azure, Azure Virtual Desktop, Microsoft 365, Exchange Online
+                    </p>
+                </div>
+
+                <!-- Infrastructure -->
+                <div data-skill-cat="itsm" class="skill-card bg-white rounded-2xl p-5 border border-ice-200 shadow-sm card-print">
+                    <div class="flex items-center gap-2.5 text-brand-700 font-bold text-sm mb-2">
+                        <span class="w-2.5 h-2.5 rounded-full bg-brand-500"></span>
+                        <span>Infrastructure</span>
+                    </div>
+                    <p class="text-sm text-slate-600 leading-relaxed">
+                        Servers, networking, endpoint security, backup &amp; disaster recovery
+                    </p>
+                </div>
+
+                <!-- POS & Applications -->
+                <div data-skill-cat="pos" class="skill-card bg-white rounded-2xl p-5 border border-ice-200 shadow-sm md:col-span-2 lg:col-span-2 card-print">
+                    <div class="flex items-center gap-2.5 text-brand-700 font-bold text-sm mb-2">
+                        <span class="w-2.5 h-2.5 rounded-full bg-brand-500"></span>
+                        <span>POS &amp; Applications</span>
+                    </div>
+                    <p class="text-sm text-slate-600 leading-relaxed">
+                        Oracle Simphony / Micros, retail POS, ERP, ASP.NET, C#, SQL
+                    </p>
+                </div>
+            </div>
+
+            <!-- Key Skills Tags -->
+            <div class="mt-6 bg-white rounded-2xl p-6 border border-ice-200 shadow-sm card-print">
+                <h3 class="text-sm font-bold uppercase tracking-wider text-brand-700 mb-3.5">Key Skills</h3>
+                <div class="flex flex-wrap gap-2">
+                    <span class="px-3 py-1.5 rounded-xl bg-ice-50 border border-ice-200 text-slate-700 text-xs sm:text-sm font-medium">IT Operations &amp; Infrastructure</span>
+                    <span class="px-3 py-1.5 rounded-xl bg-ice-50 border border-ice-200 text-slate-700 text-xs sm:text-sm font-medium">End User Computing (EUC)</span>
+                    <span class="px-3 py-1.5 rounded-xl bg-ice-50 border border-ice-200 text-slate-700 text-xs sm:text-sm font-medium">ITIL Service Desk Management</span>
+                    <span class="px-3 py-1.5 rounded-xl bg-ice-50 border border-ice-200 text-slate-700 text-xs sm:text-sm font-medium">Cybersecurity &amp; Risk Management</span>
+                    <span class="px-3 py-1.5 rounded-xl bg-ice-50 border border-ice-200 text-slate-700 text-xs sm:text-sm font-medium">Backup, DR &amp; Business Continuity</span>
+                    <span class="px-3 py-1.5 rounded-xl bg-ice-50 border border-ice-200 text-slate-700 text-xs sm:text-sm font-medium">Team Leadership &amp; Development</span>
+                    <span class="px-3 py-1.5 rounded-xl bg-ice-50 border border-ice-200 text-slate-700 text-xs sm:text-sm font-medium">IT Budget &amp; Cost Control</span>
+                    <span class="px-3 py-1.5 rounded-xl bg-ice-50 border border-ice-200 text-slate-700 text-xs sm:text-sm font-medium">Vendor &amp; Contract Management</span>
+                    <span class="px-3 py-1.5 rounded-xl bg-ice-50 border border-ice-200 text-slate-700 text-xs sm:text-sm font-medium">IT Projects &amp; Digital Transformation</span>
+                    <span class="px-3 py-1.5 rounded-xl bg-ice-50 border border-ice-200 text-slate-700 text-xs sm:text-sm font-medium">Hospitality &amp; Retail POS</span>
+                    <span class="px-3 py-1.5 rounded-xl bg-ice-50 border border-ice-200 text-slate-700 text-xs sm:text-sm font-medium">IT Site &amp; Event Mobilisation</span>
+                    <span class="px-3 py-1.5 rounded-xl bg-ice-50 border border-ice-200 text-slate-700 text-xs sm:text-sm font-medium">Management Reporting &amp; KPIs</span>
+                </div>
+            </div>
+        </section>
+
+        <!-- 4. Working Contact Section -->
+        <section id="contact" class="scroll-mt-24">
+            <div class="mb-6">
+                <h2 class="text-xl sm:text-2xl font-bold text-ink">Contact</h2>
+                <p class="text-sm text-slate-600 mt-1">Get in touch directly via phone, email, LinkedIn, or the message form below</p>
+            </div>
+
+            <div class="grid grid-cols-1 lg:grid-cols-12 gap-6">
+                <!-- Left Column: Direct Contact Cards -->
+                <div class="lg:col-span-5 space-y-4">
+                    <!-- Phone Card -->
+                    <div class="bg-white rounded-2xl p-5 border border-ice-200 shadow-sm flex items-center justify-between gap-3 card-print">
+                        <div class="flex items-center gap-3.5 min-w-0">
+                            <div class="w-11 h-11 rounded-xl bg-ice-100 text-brand-600 flex items-center justify-center shrink-0">
+                                <i class="fa-solid fa-phone text-base"></i>
+                            </div>
+                            <div class="min-w-0">
+                                <p class="text-xs font-semibold uppercase tracking-wide text-slate-500">Phone</p>
+                                <a href="tel:+971568065916" class="text-sm sm:text-base font-bold text-ink hover:text-brand-600 transition-colors block truncate">+971 56 806 5916</a>
+                            </div>
+                        </div>
+                        <button type="button" id="copy-phone-btn" class="no-print shrink-0 px-3 py-2 rounded-xl bg-ice-100 hover:bg-ice-200 text-brand-700 text-xs font-semibold border border-ice-200 transition-colors cursor-pointer">
+                            <i class="fa-regular fa-copy mr-1"></i><span id="copy-phone-label">Copy</span>
+                        </button>
+                    </div>
+
+                    <!-- Email Card -->
+                    <div class="bg-white rounded-2xl p-5 border border-ice-200 shadow-sm flex items-center justify-between gap-3 card-print">
+                        <div class="flex items-center gap-3.5 min-w-0">
+                            <div class="w-11 h-11 rounded-xl bg-ice-100 text-brand-600 flex items-center justify-center shrink-0">
+                                <i class="fa-solid fa-envelope text-base"></i>
+                            </div>
+                            <div class="min-w-0">
+                                <p class="text-xs font-semibold uppercase tracking-wide text-slate-500">Email</p>
+                                <a href="mailto:akberalitk7@gmail.com" class="text-sm sm:text-base font-bold text-ink hover:text-brand-600 transition-colors block truncate">akberalitk7@gmail.com</a>
+                            </div>
+                        </div>
+                        <button type="button" id="copy-email-btn" class="no-print shrink-0 px-3 py-2 rounded-xl bg-ice-100 hover:bg-ice-200 text-brand-700 text-xs font-semibold border border-ice-200 transition-colors cursor-pointer">
+                            <i class="fa-regular fa-copy mr-1"></i><span id="copy-email-label">Copy</span>
+                        </button>
+                    </div>
+
+                    <!-- LinkedIn Card -->
+                    <a href="https://www.linkedin.com/in/akber-ali-thandathil-9358877b" target="_blank" rel="noopener noreferrer" class="bg-white rounded-2xl p-5 border border-ice-200 hover:border-brand-500 shadow-sm flex items-center justify-between gap-3 transition-all group card-print">
+                        <div class="flex items-center gap-3.5 min-w-0">
+                            <div class="w-11 h-11 rounded-xl bg-ice-100 text-brand-600 flex items-center justify-center shrink-0">
+                                <i class="fa-brands fa-linkedin-in text-lg"></i>
+                            </div>
+                            <div class="min-w-0">
+                                <p class="text-xs font-semibold uppercase tracking-wide text-slate-500">LinkedIn</p>
+                                <span class="text-sm font-bold text-ink group-hover:text-brand-600 transition-colors block truncate">linkedin.com/in/akber-ali-thandathil</span>
+                            </div>
+                        </div>
+                        <i class="fa-solid fa-arrow-up-right-from-square text-brand-500 text-sm shrink-0"></i>
+                    </a>
+
+                    <!-- Location Card -->
+                    <div class="bg-white rounded-2xl p-5 border border-ice-200 shadow-sm flex items-center gap-3.5 card-print">
+                        <div class="w-11 h-11 rounded-xl bg-ice-100 text-brand-600 flex items-center justify-center shrink-0">
+                            <i class="fa-solid fa-location-dot text-base"></i>
+                        </div>
+                        <div>
+                            <p class="text-xs font-semibold uppercase tracking-wide text-slate-500">Location</p>
+                            <p class="text-sm sm:text-base font-bold text-ink">Abu Dhabi, United Arab Emirates</p>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Right Column: Working Contact Form -->
+                <div class="lg:col-span-7 bg-white rounded-2xl p-6 sm:p-8 border border-ice-200 shadow-sm card-print no-print">
+                    <h3 class="text-lg font-bold text-ink mb-1">Send a Message</h3>
+                    <p class="text-xs text-slate-500 mb-5">Fill out the form below to launch a pre-filled email directly to Akber Ali.</p>
+
+                    <form id="contact-form" class="space-y-4">
+                        <div class="grid grid-cols-1 sm:grid-cols-2 gap-4">
+                            <div>
+                                <label for="contact-name" class="block text-xs font-semibold text-slate-700 mb-1.5">Your Name *</label>
+                                <input type="text" id="contact-name" required placeholder="e.g. John Doe" class="w-full px-3.5 py-2.5 rounded-xl bg-ice-50 border border-ice-200 text-sm text-ink focus:outline-none focus:ring-2 focus:ring-brand-500 focus:border-brand-500">
+                            </div>
+                            <div>
+                                <label for="contact-email" class="block text-xs font-semibold text-slate-700 mb-1.5">Your Email *</label>
+                                <input type="email" id="contact-email" required placeholder="e.g. john@company.com" class="w-full px-3.5 py-2.5 rounded-xl bg-ice-50 border border-ice-200 text-sm text-ink focus:outline-none focus:ring-2 focus:ring-brand-500 focus:border-brand-500">
+                            </div>
+                        </div>
+                        <div>
+                            <label for="contact-subject" class="block text-xs font-semibold text-slate-700 mb-1.5">Subject *</label>
+                            <input type="text" id="contact-subject" required placeholder="e.g. IT Leadership Opportunity" class="w-full px-3.5 py-2.5 rounded-xl bg-ice-50 border border-ice-200 text-sm text-ink focus:outline-none focus:ring-2 focus:ring-brand-500 focus:border-brand-500">
+                        </div>
+                        <div>
+                            <label for="contact-message" class="block text-xs font-semibold text-slate-700 mb-1.5">Message *</label>
+                            <textarea id="contact-message" rows="4" required placeholder="Write your message here..." class="w-full px-3.5 py-2.5 rounded-xl bg-ice-50 border border-ice-200 text-sm text-ink focus:outline-none focus:ring-2 focus:ring-brand-500 focus:border-brand-500 resize-none"></textarea>
+                        </div>
+
+                        <div class="flex flex-wrap items-center gap-3 pt-1">
+                            <button type="submit" class="inline-flex items-center gap-2 px-6 py-2.5 rounded-xl bg-brand-600 hover:bg-brand-700 text-white font-semibold text-sm shadow-md shadow-brand-600/20 transition-all cursor-pointer">
+                                <i class="fa-solid fa-paper-plane"></i>
+                                <span>Send Message</span>
+                            </button>
+                            <div id="contact-status" class="hidden text-xs sm:text-sm font-semibold text-brand-700 bg-ice-100 border border-ice-200 px-3.5 py-2 rounded-xl"></div>
+                        </div>
+                    </form>
+                </div>
+            </div>
+        </section>
+
+    </main>
+
+    <!-- Clean White Footer -->
+    <footer class="bg-white border-t border-ice-200 py-8 text-slate-600">
+        <div class="max-w-6xl mx-auto px-4 sm:px-6 lg:px-8 flex flex-col sm:flex-row items-center justify-between gap-4 text-xs sm:text-sm">
+            <div>
+                <strong class="text-ink">Akber Ali Thandathil</strong> • Manager - Information Technology • Abu Dhabi, UAE
+            </div>
+            <div class="text-slate-500">
+                &copy; <span id="current-year"></span> Akber Ali Thandathil. All rights reserved.
+            </div>
+        </div>
+    </footer>
+
+    <!-- Interactive JavaScript -->
+    <script>
+        document.addEventListener('DOMContentLoaded', () => {
+            // Current year in footer
+            const yearEl = document.getElementById('current-year');
+            if (yearEl) yearEl.textContent = new Date().getFullYear();
+
+            // Mobile Menu Toggle
+            const mobileMenuBtn = document.getElementById('mobile-menu-btn');
+            const mobileMenu = document.getElementById('mobile-menu');
+            const mobileLinks = document.querySelectorAll('.mobile-nav-link');
+
+            if (mobileMenuBtn && mobileMenu) {
+                mobileMenuBtn.addEventListener('click', () => {
+                    mobileMenu.classList.toggle('hidden');
+                });
+                mobileLinks.forEach(link => {
+                    link.addEventListener('click', () => mobileMenu.classList.add('hidden'));
+                });
+            }
+
+            // Technical Skills Category Filter
+            const skillBtns = document.querySelectorAll('.skill-tab-btn');
+            const skillCards = document.querySelectorAll('.skill-card');
+
+            skillBtns.forEach(btn => {
+                btn.addEventListener('click', () => {
+                    const filter = btn.getAttribute('data-skill-filter');
+                    skillBtns.forEach(b => {
+                        b.classList.remove('bg-brand-600', 'text-white', 'shadow-sm');
+                        b.classList.add('text-brand-800');
+                    });
+                    btn.classList.add('bg-brand-600', 'text-white', 'shadow-sm');
+                    btn.classList.remove('text-brand-800');
+
+                    skillCards.forEach(card => {
+                        const cat = card.getAttribute('data-skill-cat');
+                        card.classList.toggle('hidden', filter !== 'all' && cat !== filter);
+                    });
+                });
+            });
+
+            // Experience Filter
+            const expBtns = document.querySelectorAll('.exp-tab-btn');
+            const expItems = document.querySelectorAll('.experience-item');
+
+            expBtns.forEach(btn => {
+                btn.addEventListener('click', () => {
+                    const filter = btn.getAttribute('data-exp-filter');
+                    expBtns.forEach(b => {
+                        b.classList.remove('bg-brand-600', 'text-white', 'shadow-sm');
+                        b.classList.add('text-brand-800');
+                    });
+                    btn.classList.add('bg-brand-600', 'text-white', 'shadow-sm');
+                    btn.classList.remove('text-brand-800');
+
+                    expItems.forEach(item => {
+                        const group = item.getAttribute('data-exp-group');
+                        item.classList.toggle('hidden', filter !== 'all' && group !== filter);
+                    });
+                });
+            });
+
+            // Copy Email to Clipboard
+            const copyBtn = document.getElementById('copy-email-btn');
+            const copyLabel = document.getElementById('copy-email-label');
+            if (copyBtn && copyLabel) {
+                copyBtn.addEventListener('click', () => {
+                    const temp = document.createElement('input');
+                    temp.value = 'akberalitk7@gmail.com';
+                    document.body.appendChild(temp);
+                    temp.select();
+                    try {
+                        document.execCommand('copy');
+                        copyLabel.textContent = 'Copied!';
+                        setTimeout(() => copyLabel.textContent = 'Copy', 2500);
+                    } catch (e) {
+                        copyLabel.textContent = 'akberalitk7@gmail.com';
+                    }
+                    document.body.removeChild(temp);
+                });
+            }
+
+            // Copy Phone to Clipboard
+            const copyPhoneBtn = document.getElementById('copy-phone-btn');
+            const copyPhoneLabel = document.getElementById('copy-phone-label');
+            if (copyPhoneBtn && copyPhoneLabel) {
+                copyPhoneBtn.addEventListener('click', () => {
+                    const temp = document.createElement('input');
+                    temp.value = '+971 56 806 5916';
+                    document.body.appendChild(temp);
+                    temp.select();
+                    try {
+                        document.execCommand('copy');
+                        copyPhoneLabel.textContent = 'Copied!';
+                        setTimeout(() => copyPhoneLabel.textContent = 'Copy', 2500);
+                    } catch (e) {
+                        copyPhoneLabel.textContent = '+971 56 806 5916';
+                    }
+                    document.body.removeChild(temp);
+                });
+            }
+
+            // Profile Photo Upload & LocalStorage Persistence
+            const photoInput = document.getElementById('photo-upload-input');
+            const heroImg = document.getElementById('hero-profile-img');
+            const navImg = document.getElementById('nav-profile-img');
+
+            try {
+                const savedPhoto = localStorage.getItem('akber_profile_photo');
+                if (savedPhoto) {
+                    if (heroImg) heroImg.src = savedPhoto;
+                    if (navImg) navImg.src = savedPhoto;
+                }
+            } catch (e) {
+                // Ignore storage restrictions
+            }
+
+            if (photoInput) {
+                photoInput.addEventListener('change', (e) => {
+                    const file = e.target.files && e.target.files[0];
+                    if (!file) return;
+                    const reader = new FileReader();
+                    reader.onload = (ev) => {
+                        const dataUrl = ev.target.result;
+                        if (heroImg) heroImg.src = dataUrl;
+                        if (navImg) navImg.src = dataUrl;
+                        try {
+                            localStorage.setItem('akber_profile_photo', dataUrl);
+                        } catch (err) {
+                            // Ignore quota errors
+                        }
+                    };
+                    reader.readAsDataURL(file);
+                });
+            }
+
+            // Contact Form Submission (mailto + confirmation toast)
+            const contactForm = document.getElementById('contact-form');
+            const contactStatus = document.getElementById('contact-status');
+            if (contactForm && contactStatus) {
+                contactForm.addEventListener('submit', (e) => {
+                    e.preventDefault();
+                    const name = document.getElementById('contact-name').value.trim();
+                    const email = document.getElementById('contact-email').value.trim();
+                    const subject = document.getElementById('contact-subject').value.trim();
+                    const message = document.getElementById('contact-message').value.trim();
+
+                    if (!name || !email || !subject || !message) {
+                        contactStatus.textContent = 'Please fill in all required fields.';
+                        contactStatus.classList.remove('hidden');
+                        return;
+                    }
+
+                    const mailBody = `Name: ${name}\nEmail: ${email}\n\n${message}`;
+                    const mailtoUrl = `mailto:akberalitk7@gmail.com?subject=${encodeURIComponent(subject)}&body=${encodeURIComponent(mailBody)}`;
+                    window.location.href = mailtoUrl;
+
+                    contactStatus.textContent = 'Thank you! Opening your email app with your pre-filled message.';
+                    contactStatus.classList.remove('hidden');
+                    contactForm.reset();
+                });
+            }
+        });
+    </script>
+</body>
+</html>
